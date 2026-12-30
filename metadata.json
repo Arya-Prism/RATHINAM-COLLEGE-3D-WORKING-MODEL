@@ -1,0 +1,6 @@
+{
+  "name": "Rathinam Campus Tour 3D",
+  "description": "Interactive 3D virtual campus exploration platform for Rathinam Technical Campus, Coimbatore, Tamil Nadu with A* wayfinding, guided tours, mini-map, search, and day/night architectural visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
